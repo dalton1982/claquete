@@ -1,0 +1,1 @@
+39f5ee3abeca675523a72bc9e364daceffd8d8dc8fd6b1541eb57100606fc573  go4pp-claquete-operator-wrapper-0.1.0-apache-2.0.zip
